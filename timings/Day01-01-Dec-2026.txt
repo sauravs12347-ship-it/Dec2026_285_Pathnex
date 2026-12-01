@@ -1,0 +1,2 @@
+whole day connect ec2 to git
+still continued
